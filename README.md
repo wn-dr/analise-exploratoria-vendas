@@ -36,7 +36,6 @@ O conjunto original utilizado foi o **`sales_data.csv`**, uma base didática dis
 
 | Biblioteca | Utilização no projeto |
 |---|---|
-| **Google Colab** | Desenvolvimento e execução do notebook na nuvem |
 | **Python** | Linguagem utilizada em toda a análise |
 | **Pandas** | Leitura, inspeção, transformação, agrupamento e exportação dos dados |
 | **NumPy** | Cálculos condicionais, normalização e tratamento de resultados |
