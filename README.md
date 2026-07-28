@@ -11,7 +11,6 @@
 
 Este projeto apresenta uma **Análise Exploratória de Dados (EDA)** aplicada a uma base de vendas. O trabalho foi desenvolvido no Google Colab com o objetivo de transformar dados brutos em informações que apoiem a tomada de decisão.
 
-Durante a revisão do exercício anterior, percebi que apenas executar o código não era suficiente. Por isso, aprofundei a análise, documentei as ferramentas utilizadas, expliquei as principais funções e relacionei os resultados encontrados a recomendações práticas.
 
 
 ## 🎯 Objetivo
